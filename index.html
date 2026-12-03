@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>typetest</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>typetest</h1>
+<div id="bar"></div>
+<div id="app">
+  <div id="game">
+    <div id="timer"></div>
+    <div id="view"><div id="words"><div id="caret"></div></div></div>
+  </div>
+  <div id="res">
+    <div class="big" id="rWpm">0</div><div class="lbl">wpm</div>
+    <canvas id="graph"></canvas>
+    <div id="stats">
+      <div><b id="rAcc"></b><span class="lbl">accuracy</span></div>
+      <div><b id="rRaw"></b><span class="lbl">raw</span></div>
+      <div><b id="rChars"></b><span class="lbl">correct / wrong</span></div>
+      <div><b id="rTime"></b><span class="lbl">time</span></div>
+      <div><b id="rBest"></b><span class="lbl">best</span></div>
+    </div>
+    <button id="again">next test</button>
+  </div>
+</div>
+<div id="hint"><kbd>tab</kbd> restart &nbsp; start typing to begin</div>
+<footer id="themes"></footer>
+<script src="script.js"></script>
+</body>
+</html>
