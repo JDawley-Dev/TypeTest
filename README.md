@@ -2,6 +2,8 @@
 
 A minimalist typing speed test inspired by Monkeytype, built with plain HTML, CSS and JavaScript (no frameworks, no build step).
 
+**Live demo:** https://jdawley-dev.github.io/typetest/
+
 ## Features
 - **Time mode** (15 / 30 / 60 / 120 s) and **word mode** (10 / 25 / 50 / 100 words)
 - Optional **punctuation** and **numbers**
